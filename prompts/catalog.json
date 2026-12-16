@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "styleId": "stylized-pbr-fantasy-v1",
+  "styleName": "Stylized PBR Fantasy (example preset)",
+  "styleDoc": "docs/STYLE_GUIDE.md",
+  "imageModel": "Google Nano Banana (Gemini image generation)",
+  "presentationSuffix": "Art style: stylized semi-realistic fantasy, hand-painted PBR material detail, clean readable silhouette, tactile cloth, carved stone, aged bronze and matte lacquer, restrained emissive accents, soft ink-wash-inspired color harmony. Presentation: single centered object, entire object visible with 12% margin, three-quarter front-left view at eye level, neutral seamless light-gray studio background (#d9d9d9), soft diffused key light from upper left, subtle cool rim light, no cast shadow on background, 85mm orthographic-like lens, 1024x1024 square. No text, no watermark, no border, no multiple views, no extra props, no pedestal unless specified.",
+  "negativePrompt": "anime cel-shading, chibi, cartoon, photorealistic photograph, existing copyrighted characters, franchise logos, trademarked emblems, text, letters, watermark, logo, signature, multiple objects, split panel, turnaround sheet, character sheet, cropped, cut off, blurry, lowpoly, flat shading, heavy vignette, harsh colored lighting, neon background, complex scenery background, ground clutter",
+  "categoryDefaults": {
+    "character": { "heightM": 1.8, "maxTris": 40000, "textureSize": 1024 },
+    "architecture": { "heightM": 6.0, "maxTris": 30000, "textureSize": 1024 },
+    "prop": { "heightM": 1.5, "maxTris": 12000, "textureSize": 1024 },
+    "weapon": { "heightM": 1.2, "maxTris": 8000, "textureSize": 512 }
+  },
+  "assets": [
+    {
+      "id": "sample_wayfarer",
+      "suite": "samples-characters",
+      "category": "character",
+      "name": "Sample Wayfarer",
+      "outputName": "sample_wayfarer.glb",
+      "heightM": 1.82,
+      "maxTris": 40000,
+      "textureSize": 1024,
+      "prompt": "A generic fantasy wayfarer standing in a relaxed A-pose, wearing a layered hooded traveling cloak, a practical leather belt with a small pouch, wrapped forearms, fitted trousers and sturdy cloth boots. A plain wooden walking staff is strapped diagonally across the back. Neutral confident expression, simple readable shapes, muted indigo, warm brown and antique brass palette. Clean complete full body with arms slightly away from the torso, open hands with visible finger gaps, feet shoulder-width apart, no base, no props on the ground.",
+      "notes": "Example character entry: tests silhouette readability and complete full-body framing."
+    },
+    {
+      "id": "sample_stone_lantern",
+      "suite": "samples-props",
+      "category": "prop",
+      "name": "Sample Stone Lantern",
+      "outputName": "sample_stone_lantern.glb",
+      "heightM": 1.6,
+      "maxTris": 10000,
+      "textureSize": 1024,
+      "prompt": "A weathered carved stone garden lantern with a broad stepped base, a short hexagonal pillar, a pierced window chamber and a gently upturned capstone with a simple carved cloud motif. A tiny warm amber glow sits inside the chamber behind thin stone ribs. Chipped edges, moss in a few crevices, readable chunky silhouette, single connected object grounded on its base.",
+      "notes": "Example prop entry: tests simple hard-surface shape and clean background separation."
+    },
+    {
+      "id": "sample_watchtower",
+      "suite": "samples-architecture",
+      "category": "architecture",
+      "name": "Sample Watchtower",
+      "outputName": "sample_watchtower.glb",
+      "heightM": 6.5,
+      "maxTris": 30000,
+      "textureSize": 1024,
+      "prompt": "A compact timber-and-stone watchtower with a square masonry base, exposed dark wooden beams, a shingled roof with slight eaves, a small shuttered window and a bronze bell hanging beneath the roof beam. Weathered plaster, matte roof tiles, aged wood grain, restrained warm window light. Entire tower visible from base to finial, no surrounding scenery, no ground plane, front entrance facing the viewer.",
+      "notes": "Example architecture entry: tests vertical landmark framing and tile budget."
+    },
+    {
+      "id": "sample_ritual_blade",
+      "suite": "samples-weapons",
+      "category": "weapon",
+      "name": "Sample Ritual Blade",
+      "outputName": "sample_ritual_blade.glb",
+      "heightM": 1.15,
+      "maxTris": 8000,
+      "textureSize": 512,
+      "prompt": "A single ornate double-edged fantasy sword standing vertically with the tip up and pommel down. A straight dark steel blade with a subtle engraved central ridge, an aged bronze crossguard shaped like two stylized leaves, a leather-wrapped grip and a round bronze pommel with a small matte teal inlay. Complete isolated weapon, symmetrical, readable silhouette, grounded at the pommel, no scabbard and no hand.",
+      "notes": "Example weapon entry: tests thin elongated geometry and safe vertical framing."
+    }
+  ]
+}

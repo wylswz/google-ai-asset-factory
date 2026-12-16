@@ -1,0 +1,9 @@
+[
+  ["spine_02", "X", 18],
+  ["Head", "Z", 25],
+  ["upperarm_l", "X", 60],
+  ["lowerarm_r", "X", -45],
+  ["thigh_l", "X", -35],
+  ["calf_l", "X", 45],
+  ["foot_r", "X", 15]
+]
